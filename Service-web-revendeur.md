@@ -14,7 +14,7 @@ base.
 
 ####  Processus
 
-Le processus de commande se compose en trois étapes&nbsp_place_holder;:
+Le processus de commande se compose en trois étapes :
 
   * création de l'ID client 
   * création de la commande 
@@ -22,15 +22,15 @@ Le processus de commande se compose en trois étapes&nbsp_place_holder;:
 
 ####  Codes d'erreur communs
 
-  * InvalidKey&nbsp_place_holder;: la clé d'API est invalide 
-  * UnknownReseller&nbsp_place_holder;: le revendeur spécifié est inconnu 
-  * Forbidden&nbsp_place_holder;: l'accès à cette requête est interdite 
-  * InternalError&nbsp_place_holder;: une erreur indéterminée est survenue 
-  * DataMissing&nbsp_place_holder;: des arguments obligatoires n'ont pas été renseignés 
+  * InvalidKey : la clé d'API est invalide 
+  * UnknownReseller : le revendeur spécifié est inconnu 
+  * Forbidden : l'accès à cette requête est interdite 
+  * InternalError : une erreur indéterminée est survenue 
+  * DataMissing : des arguments obligatoires n'ont pas été renseignés 
 
 ##  Récupération des métadonnées
 
-###  Trouver un ou plusieurs titres (Vocabulaire XML&nbsp_place_holder;:
+###  Trouver un ou plusieurs titres (Vocabulaire XML :
 immatériel.fr)
 
 [https://ws.immateriel.fr/fr/web_service/book_query](https://ws.immateriel.fr/
@@ -40,15 +40,15 @@ fr/web_service/book_query)
 
 #####  Commun
 
-  * **api_key**&nbsp_place_holder;: Clé d'identification 
-  * **reseller_id**&nbsp_place_holder;: ID revendeur immatériel.fr ou **reseller_dilicom_gencod**&nbsp_place_holder;: ID revendeur dilicom 
+  * **api_key** : Clé d'identification 
+  * **reseller_id** : ID revendeur immatériel.fr ou **reseller_dilicom_gencod** : ID revendeur dilicom 
 
 #####  Argument de recherche
 
-  * **isbn**&nbsp_place_holder;: ISBN de l'ouvrage 
-  * **publisher_id**&nbsp_place_holder;: ID immatériel.fr de l'éditeur ou **publisher_dilicom_gencod**&nbsp_place_holder;: ID dilicom de l'éditeur 
-  * **since**&nbsp_place_holder;: titres ajoutés/modifiés depuis cette date format AAAA-MM-JJ 
-  * **q**&nbsp_place_holder;: champ de recherche libre "Indisponible" 
+  * **isbn** : ISBN de l'ouvrage 
+  * **publisher_id** : ID immatériel.fr de l'éditeur ou **publisher_dilicom_gencod** : ID dilicom de l'éditeur 
+  * **since** : titres ajoutés/modifiés depuis cette date format AAAA-MM-JJ 
+  * **q** : champ de recherche libre "Indisponible" 
 
 _Si aucun argument de recherche n'est spécifié, tous les titres disponibles à
 la vente pour le revendeur sont retournés_
@@ -111,7 +111,7 @@ onn%C3%A9es_%C3%A0_destination_des_revendeurs_%28format_W3C%29)).
 
 Une œuvre (_book_) est associée à 1 ou plusieurs offres (_product_), une offre
 est composée de 1 ou plusieurs ressources (_resource_). Toutes les offres
-associées à une œuvre partagent les mêmes métadonnées&nbsp_place_holder;; les
+associées à une œuvre partagent les mêmes métadonnées ; les
 seules différences sont le prix, les ressources et l'isbn.
 
 **Notez que c'est l'ISBN de l'offre (_product_) qu'il faut utiliser pour passer commande.**
@@ -155,21 +155,21 @@ fr/fr/web_service/push_customer)
 
 #####  Obligatoire
 
-  * **api_key**&nbsp_place_holder;: Clé d'identification 
-  * **reseller_id**&nbsp_place_holder;: ID revendeur immatériel.fr ou **reseller_dilicom_gencod**&nbsp_place_holder;: ID revendeur dilicom 
-  * **customer_uid**&nbsp_place_holder;: ID client revendeur 
-  * **email**&nbsp_place_holder;: email client 
-  * **firstname**&nbsp_place_holder;: prénom client 
-  * **lastname**&nbsp_place_holder;: nom client 
-  * **country**&nbsp_place_holder;: pays adresse client (ISO-3166) 
+  * **api_key** : Clé d'identification 
+  * **reseller_id** : ID revendeur immatériel.fr ou **reseller_dilicom_gencod** : ID revendeur dilicom 
+  * **customer_uid** : ID client revendeur 
+  * **email** : email client 
+  * **firstname** : prénom client 
+  * **lastname** : nom client 
+  * **country** : pays adresse client (ISO-3166) 
 
 #####  Facultatif
 
-  * **company**&nbsp_place_holder;: nom société 
-  * **street**&nbsp_place_holder;: rue adresse client 
-  * **complement**&nbsp_place_holder;: complement adresse client 
-  * **zipcode**&nbsp_place_holder;: code postal adresse client 
-  * **city**&nbsp_place_holder;: ville adresse client 
+  * **company** : nom société 
+  * **street** : rue adresse client 
+  * **complement** : complement adresse client 
+  * **zipcode** : code postal adresse client 
+  * **city** : ville adresse client 
 
 ####  Réponse
 
@@ -179,14 +179,14 @@ fr/fr/web_service/push_customer)
     </response>
     
 
-  * **id**&nbsp_place_holder;: ID du client dans la base immatériel.fr 
-  * **customer_uid**&nbsp_place_holder;: ID du client dans la base du revendeur 
-  * **login**&nbsp_place_holder;: identifiant du client 
-  * **password**&nbsp_place_holder;: mot de passe du client 
+  * **id** : ID du client dans la base immatériel.fr 
+  * **customer_uid** : ID du client dans la base du revendeur 
+  * **login** : identifiant du client 
+  * **password** : mot de passe du client 
 
 ####  Codes d'erreur
 
-  * ExistingCustomer&nbsp_place_holder;: le client a déjà été ajouté dans la base 
+  * ExistingCustomer : le client a déjà été ajouté dans la base 
 
 ###  Créer une nouvelle commande
 
@@ -203,15 +203,15 @@ jouter_un_revendeur_.28acc.C3.A8s_limit.C3.A9_distributeurs.29).
 
 #####  Obligatoire
 
-  * **api_key**&nbsp_place_holder;: Clé d'identification 
-  * **reseller_id**&nbsp_place_holder;: ID revendeur immatériel.fr ou **reseller_dilicom_gencod**&nbsp_place_holder;: ID revendeur dilicom 
-  * **order_uid**&nbsp_place_holder;: ID commande revendeur 
-  * **customer_uid**&nbsp_place_holder;: ID client revendeur 
-  * **(OBSOLÈTE, ne plus utiliser) books**&nbsp_place_holder;: liste ISBN des produits sous la forme &books[]=ISBN1&books[]=ISBN2&books[]=ISBN3 
-  * **order_lines**&nbsp_place_holder;: table de hachage des lignes de commandes ayant pour chaque produit&nbsp_place_holder;: 
-    * **price**&nbsp_place_holder;: prix en centimes 
-    * **currency** (facultatif, EUR par défaut)&nbsp_place_holder;: devise 
-    * **qty**&nbsp_place_holder;: quantité commandée 
+  * **api_key** : Clé d'identification 
+  * **reseller_id** : ID revendeur immatériel.fr ou **reseller_dilicom_gencod** : ID revendeur dilicom 
+  * **order_uid** : ID commande revendeur 
+  * **customer_uid** : ID client revendeur 
+  * **(OBSOLÈTE, ne plus utiliser) books** : liste ISBN des produits sous la forme &books[]=ISBN1&books[]=ISBN2&books[]=ISBN3 
+  * **order_lines** : table de hachage des lignes de commandes ayant pour chaque produit : 
+    * **price** : prix en centimes 
+    * **currency** (facultatif, EUR par défaut) : devise 
+    * **qty** : quantité commandée 
 
 **order_lines** doit être sous la forme &order_lines[ISBN1][price]=PRIX1&order_lines[ISBN1][qty]=QUANTITE1&order_lines[ISBN2][price]=PRIX2&order_lines[ISBN2][qty]=QUANTITE2 Le prix doit être renseigné en centimes (4,99 euros doit être indiqué 499). Pour nos partenaires hors UE, il est également possible d'indiquer la devise via order_lines[ISBN1][currency]=CAD 
 
@@ -227,17 +227,17 @@ titres sont commandés.
     </response>
     
 
-  * **id**&nbsp_place_holder;: ID de la commande dans la base immatériel.fr 
-  * **order_uid**&nbsp_place_holder;: ID de la commande dans la base du revendeur 
-  * **download_key**&nbsp_place_holder;: clé de téléchargement pour la commande 
-  * **amount**&nbsp_place_holder;: montant total de la commande 
-  * **tax**&nbsp_place_holder;: montant total des taxes 
+  * **id** : ID de la commande dans la base immatériel.fr 
+  * **order_uid** : ID de la commande dans la base du revendeur 
+  * **download_key** : clé de téléchargement pour la commande 
+  * **amount** : montant total de la commande 
+  * **tax** : montant total des taxes 
 
 ####  Codes d'erreur
 
-  * ExistingOrder&nbsp_place_holder;: la commande existe déjà dans la base 
-  * SellForbidden&nbsp_place_holder;: vous n'êtes pas autorisé à commander un ou plusieurs des titres demandés 
-  * UnknownCustomer&nbsp_place_holder;: le client n'existe pas dans la base&nbsp_place_holder;: commencez par le créer via la commande push_customer 
+  * ExistingOrder : la commande existe déjà dans la base 
+  * SellForbidden : vous n'êtes pas autorisé à commander un ou plusieurs des titres demandés 
+  * UnknownCustomer : le client n'existe pas dans la base : commencez par le créer via la commande push_customer 
 
 ###  Vérifier la capacité de retour
 
@@ -253,14 +253,14 @@ d'abord vérifier si le retour est possible.
 
 #####  Obligatoire
 
-  * **api_key**&nbsp_place_holder;: Clé d'identification 
-  * **reseller_id**&nbsp_place_holder;: ID revendeur immatériel.fr ou **reseller_dilicom_gencod**&nbsp_place_holder;: ID revendeur dilicom 
-  * **order_uid**&nbsp_place_holder;: ID commande revendeur 
-  * **customer_uid**&nbsp_place_holder;: ID client revendeur 
+  * **api_key** : Clé d'identification 
+  * **reseller_id** : ID revendeur immatériel.fr ou **reseller_dilicom_gencod** : ID revendeur dilicom 
+  * **order_uid** : ID commande revendeur 
+  * **customer_uid** : ID client revendeur 
 
 #####  Facultatif
 
-  * **books**&nbsp_place_holder;: liste ISBN des produits à tester sous la forme &books[]=ISBN1&books[]=ISBN2&books[]=ISBN3. Par défaut toute la commande sera testée 
+  * **books** : liste ISBN des produits à tester sous la forme &books[]=ISBN1&books[]=ISBN2&books[]=ISBN3. Par défaut toute la commande sera testée 
 
 ####  Réponse
 
@@ -295,14 +295,14 @@ commande.
 
 #####  Obligatoire
 
-  * **api_key**&nbsp_place_holder;: Clé d'identification 
-  * **reseller_id**&nbsp_place_holder;: ID revendeur immatériel.fr ou **reseller_dilicom_gencod**&nbsp_place_holder;: ID revendeur dilicom 
-  * **order_uid**&nbsp_place_holder;: ID commande revendeur 
-  * **customer_uid**&nbsp_place_holder;: ID client revendeur 
+  * **api_key** : Clé d'identification 
+  * **reseller_id** : ID revendeur immatériel.fr ou **reseller_dilicom_gencod** : ID revendeur dilicom 
+  * **order_uid** : ID commande revendeur 
+  * **customer_uid** : ID client revendeur 
 
 #####  Facultatif
 
-  * **books**&nbsp_place_holder;: liste ISBN des produits à annuler sous la forme &books[]=ISBN1&books[]=ISBN2&books[]=ISBN3. Par défaut toute la commande sera annulée 
+  * **books** : liste ISBN des produits à annuler sous la forme &books[]=ISBN1&books[]=ISBN2&books[]=ISBN3. Par défaut toute la commande sera annulée 
 
 ####  Réponse
 
@@ -321,9 +321,9 @@ eriel.fr/fr/web_service/order_download_list)
 
 #####  Obligatoire
 
-  * **api_key**&nbsp_place_holder;: Clé d'identification 
-  * **reseller_id**&nbsp_place_holder;: ID revendeur immatériel.fr ou **reseller_dilicom_gencod**&nbsp_place_holder;: ID revendeur dilicom 
-  * **order_uid**&nbsp_place_holder;: ID commande revendeur 
+  * **api_key** : Clé d'identification 
+  * **reseller_id** : ID revendeur immatériel.fr ou **reseller_dilicom_gencod** : ID revendeur dilicom 
+  * **order_uid** : ID commande revendeur 
 
 ####  Réponse
 
@@ -338,14 +338,14 @@ eriel.fr/fr/web_service/order_download_list)
     </response>
     
 
-  * **url**&nbsp_place_holder;: lien vers la ressource 
-  * **name**&nbsp_place_holder;: nom de la ressource 
-  * **mimetype**&nbsp_place_holder;: type MIME de la ressource 
-  * **format_key**&nbsp_place_holder;: clé du format de la ressource 
+  * **url** : lien vers la ressource 
+  * **name** : nom de la ressource 
+  * **mimetype** : type MIME de la ressource 
+  * **format_key** : clé du format de la ressource 
 
 ####  Codes d'erreur
 
-  * UnknownOrder&nbsp_place_holder;: la commande n'existe pas dans la base 
+  * UnknownOrder : la commande n'existe pas dans la base 
 
 ###  Liste des téléchargements disponibles pour un client donné
 
@@ -356,9 +356,9 @@ materiel.fr/fr/web_service/customer_download_list)
 
 #####  Obligatoire
 
-  * **api_key**&nbsp_place_holder;: Clé d'identification 
-  * **reseller_id**&nbsp_place_holder;: ID revendeur immatériel.fr ou **reseller_dilicom_gencod**&nbsp_place_holder;: ID revendeur dilicom 
-  * **customer_uid**&nbsp_place_holder;: ID client revendeur 
+  * **api_key** : Clé d'identification 
+  * **reseller_id** : ID revendeur immatériel.fr ou **reseller_dilicom_gencod** : ID revendeur dilicom 
+  * **customer_uid** : ID client revendeur 
 
 ####  Réponse
 
@@ -366,7 +366,7 @@ voir liste pour une commande
 
 ####  Codes d'erreur
 
-  * UnknownCustomer&nbsp_place_holder;: le client n'existe pas dans la base 
+  * UnknownCustomer : le client n'existe pas dans la base 
 
 ###  Ajouter un revendeur (accès limité distributeurs)
 
@@ -377,17 +377,17 @@ fr/fr/web_service/push_reseller)
 
 #####  Obligatoire
 
-  * **api_key**&nbsp_place_holder;: Clé d'identification 
-  * **dilicom_gencod**&nbsp_place_holder;: ID revendeur dilicom 
-  * **company_name**&nbsp_place_holder;: nom revendeur 
-  * **country**&nbsp_place_holder;: pays adresse revendeur (ISO-3166) 
+  * **api_key** : Clé d'identification 
+  * **dilicom_gencod** : ID revendeur dilicom 
+  * **company_name** : nom revendeur 
+  * **country** : pays adresse revendeur (ISO-3166) 
 
 #####  Facultatif
 
-  * **street**&nbsp_place_holder;: rue adresse revendeur 
-  * **complement**&nbsp_place_holder;: complement adresse revendeur 
-  * **zipcode**&nbsp_place_holder;: code postal adresse revendeur 
-  * **city**&nbsp_place_holder;: ville adresse revendeur 
+  * **street** : rue adresse revendeur 
+  * **complement** : complement adresse revendeur 
+  * **zipcode** : code postal adresse revendeur 
+  * **city** : ville adresse revendeur 
 
 ####  Réponse
 
@@ -397,8 +397,8 @@ fr/fr/web_service/push_reseller)
     </response>
     
 
-  * **id**&nbsp_place_holder;: ID du revendeur dans la base immatériel.fr 
-  * **reseller_dilicom_gencod**&nbsp_place_holder;: gencod dilicom du revendeur 
+  * **id** : ID du revendeur dans la base immatériel.fr 
+  * **reseller_dilicom_gencod** : gencod dilicom du revendeur 
 
   
 
