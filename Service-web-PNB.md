@@ -99,8 +99,8 @@ titres sont commandés.
 
 ###  Déclencher un prêt
 
-[https://ws.immateriel.fr/fr/web_service/push_load_pnb](https://ws.immat
-eriel.fr/fr/web_service/push_load_pnb)
+[https://ws.immateriel.fr/fr/web_service/push_loan_pnb](https://ws.immat
+eriel.fr/fr/web_service/push_loan_pnb)
 
 ####  Arguments
 
