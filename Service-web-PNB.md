@@ -4,25 +4,6 @@
 Des services spécifiques ont été conçus pour les commandes aux collectivités. 
 Ces derniers reprennent en grande partie la forme des services pour le grand public.
 
-####  Requête et réponse
-
-Les requêtes se font via une commande HTTP GET ou POST. La réponse est
-retournée via un flux XML.
-
-####  Différence entre ID immatériel et ID revendeur
-
-L'ID immatériel est l'ID fournit par immatériel.fr pour une entité donnée.
-L'ID revendeur quant à elle est l'ID définie par le revendeur dans sa propre
-base.
-
-####  Processus
-
-Le processus de commande se compose en trois étapes :
-
-  * création de l'ID client 
-  * création de la commande 
-  * récupération des URL d'accès 
-
 ####  Codes d'erreur communs
 
   * InvalidKey : la clé d'API est invalide 
