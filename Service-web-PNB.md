@@ -17,8 +17,7 @@ Ces derniers reprennent en grande partie la forme des services pour le grand pub
 ###  Trouver un ou plusieurs titres (Vocabulaire XML :
 immatériel.fr)
 
-[https://ws.immateriel.fr/fr/web_service/book_query_onix_3_pnb](https://ws
-.immateriel.fr/fr/web_service/book_query_onix_3_pnb)
+[https://ws.immateriel.fr/fr/web_service/book_query_onix_3_pnb](https://ws.immateriel.fr/fr/web_service/book_query_onix_3_pnb)
 
 ####  Arguments
 
@@ -45,8 +44,7 @@ _Codes communs uniquement_
 
 ###  Créer une nouvelle commande
 
-[https://ws.immateriel.fr/fr/web_service/push_order_pnb](https://ws.immateriel.fr/
-fr/web_service/push_order_pnb)
+[https://ws.immateriel.fr/fr/web_service/push_order_pnb](https://ws.immateriel.fr/fr/web_service/push_order_pnb)
 
 Contrairement au services à destination du grand public, il n'y a pas de service de création de client final.
 
@@ -99,8 +97,7 @@ titres sont commandés.
 
 ###  Déclencher un prêt
 
-[https://ws.immateriel.fr/fr/web_service/push_loan_pnb](https://ws.immat
-eriel.fr/fr/web_service/push_loan_pnb)
+[https://ws.immateriel.fr/fr/web_service/push_loan_pnb](https://ws.immateriel.fr/fr/web_service/push_loan_pnb)
 
 ####  Arguments
 
@@ -118,8 +115,7 @@ eriel.fr/fr/web_service/push_loan_pnb)
     <response>
      <result type="DownloadList" order_uid="UID">
       <product isbn="ISBN">
-       <link url="[http://ws.immateriel.fr/fr/web_service/download?resource_id=ID&download_key=DLKEY](http://ws.immateriel.fr/fr/web_service/download?resource_id=ID&download_key=DLKEY)" 
-            name="Epub" format_key="epub" mimetype="application/epub"/>
+       <link url="[http://ws.immateriel.fr/fr/web_service/download?resource_id=ID&download_key=DLKEY](http://ws.immateriel.fr/fr/web_service/download?resource_id=ID&download_key=DLKEY)" name="Epub" format_key="epub" mimetype="application/epub"/>
       </product>
      </result>
     </response>
@@ -138,8 +134,7 @@ eriel.fr/fr/web_service/push_loan_pnb)
 
 ###  Récupérer les détails de lignes de commandes
 
-[https://ws.immateriel.fr/fr/web_service/get_order_pnb](https://ws.immat
-eriel.fr/fr/web_service/get_order_pnb)
+[https://ws.immateriel.fr/fr/web_service/get_order_pnb](https://ws.immateriel.fr/fr/web_service/get_order_pnb)
 
 ####  Arguments
 
@@ -161,8 +156,7 @@ TODO
 
 ###  Ajouter un revendeur (accès limité aggregateurs)
 
-[https://ws.immateriel.fr/fr/web_service/push_reseller](https://ws.immateriel.
-fr/fr/web_service/push_reseller)
+[https://ws.immateriel.fr/fr/web_service/push_reseller](https://ws.immateriel.fr/fr/web_service/push_reseller)
 
 Même service que pour le grand public.
 
