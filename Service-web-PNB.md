@@ -14,8 +14,7 @@ Ces derniers reprennent en grande partie la forme des services pour le grand pub
 
 ##  Récupération des métadonnées
 
-###  Trouver un ou plusieurs titres (Vocabulaire XML :
-immatériel.fr)
+###  Trouver un ou plusieurs titres au format ONIX 3
 
 [https://ws.immateriel.fr/fr/web_service/book_query_onix_3_pnb](https://ws.immateriel.fr/fr/web_service/book_query_onix_3_pnb)
 
