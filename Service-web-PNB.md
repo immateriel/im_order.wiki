@@ -130,6 +130,7 @@ titres sont commandés.
 
   * UnknownOrderLine : la ligne de commande n'existe pas dans la base 
   * LoanAlreadyExists : une demande de prêt similaire a déjà été faite
+  * LoanLimitReached : la limite des prêts est atteinte
 
 
 ###  Récupérer les détails de lignes de commandes
@@ -147,8 +148,12 @@ titres sont commandés.
 ####  Réponse
 
 
-TODO
-
+    <response>
+     <result type="OrderPnb" order_uid="UID">
+      <order_line order_line_uid="uid" loan_max="20" loan_current="EMPRUNT EFFECTUÉS"/>
+     </result>
+    </response>
+    
 
 ####  Codes d'erreur
 
