@@ -115,7 +115,7 @@ titres sont commandés.
     <response>
      <result type="DownloadList" order_uid="UID">
       <product isbn="ISBN">
-       <link url="[http://ws.immateriel.fr/fr/web_service/download?resource_id=ID&download_key=DLKEY](http://ws.immateriel.fr/fr/web_service/download?resource_id=ID&download_key=DLKEY)" name="Epub" format_key="epub" mimetype="application/epub"/>
+       <link url="http://ws.immateriel.fr/fr/web_service/download/DLKEY/ID" name="Epub" format_key="epub" mimetype="application/epub"/>
       </product>
      </result>
     </response>
