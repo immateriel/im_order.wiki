@@ -92,7 +92,6 @@ titres sont commandés.
 
   * ExistingOrder : la commande existe déjà dans la base 
   * SellForbidden : vous n'êtes pas autorisé à commander un ou plusieurs des titres demandés 
-  * UnknownCustomer : le client n'existe pas dans la base : commencez par le créer via la commande push_customer 
 
 ###  Déclencher un prêt
 
