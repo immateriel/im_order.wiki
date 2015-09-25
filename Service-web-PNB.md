@@ -147,7 +147,7 @@ titres sont commandés.
 
 
     <response>
-     <result type="OrderPnb" order_uid="UID">
+     <result type="OrderPnb">
       <order_line order_line_uid="uid" total_loans="EMPRUNT MAX POUR CETTE LIGNE" current_loans="NB EMPRUNTS EFFECTUÉS" remaining_loans="NB EMPRUNTS RESTANTS"/>
      </result>
     </response>
