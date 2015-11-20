@@ -60,13 +60,17 @@ jouter_un_revendeur_.28acc.C3.A8s_limit.C3.A9_distributeurs.29).
   * **api_key** : Clé d'identification 
   * **reseller_id** : ID revendeur immatériel.fr ou **reseller_dilicom_gencod** : ID revendeur dilicom 
   * **order_uid** : ID commande revendeur 
-  * **customer_country** : Pays du client collectivité
   * **order_lines** : table de hachage des lignes de commandes ayant pour chaque produit : 
     * **order_line_uid** : ID ligne de commande revendeur
     * **price** : prix en centimes 
     * **currency** (facultatif, EUR par défaut) : devise 
     * **qty** : quantité commandée 
 
+##### Facultatif
+
+  * **customer_country** : Pays du client collectivité (par défaut FR)
+
+##### Notes
 
 **order_lines** doit être sous la forme &order_lines[ISBN1][price]=PRIX1&order_lines[ISBN1][qty]=QUANTITE1&order_lines[ISBN2][price]=PRIX2&order_lines[ISBN2][qty]=QUANTITE2 Le prix doit être renseigné en centimes (4,99 euros doit être indiqué 499). Pour nos partenaires hors UE, il est également possible d'indiquer la devise via order_lines[ISBN1][currency]=CAD 
 
@@ -85,8 +89,8 @@ titres sont commandés.
   * **id** : ID de la commande dans la base immatériel.fr 
   * **order_uid** : ID de la commande dans la base du revendeur 
   * **download_key** : clé de téléchargement pour la commande 
-  * **amount** : montant total de la commande 
-  * **tax** : montant total des taxes 
+  * **amount** : montant total de la commande (ignorable)
+  * **tax** : montant total des taxes (ignorable)
 
 ####  Codes d'erreur
 
@@ -105,7 +109,12 @@ titres sont commandés.
   * **reseller_id** : ID revendeur immatériel.fr ou **reseller_dilicom_gencod** : ID revendeur dilicom 
   * **order_line_uid** : ID ligne commande revendeur 
   * **loan_uid** : ID collectivité du prêt
-  * **medium** : download ou streaming
+  * **medium** : download ou streaming (streaming ignoré pour le moment)
+
+#####  Facultatif
+
+  * **callback_url** : URL d’indication de retour anticipé
+  
 
 ####  Réponse
 
