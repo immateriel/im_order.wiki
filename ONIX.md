@@ -1,18 +1,4 @@
 # ONIX
-
-### Un article de DocuWiki.
-
-Aller à : Navigation, Rechercher
-
-## Sommaire
-
-[[masquer](javascript:toggleToc())]
-
-  * 1 Changement de prix et offres promotionnelles
-  * 2 Multi-formats
-  * 3 Mise à jour des couvertures
-  * 4 Livres à paraître
-
 ##  Changement de prix et offres promotionnelles
 
 ONIX 3.0 permet d'indiquer plusieurs prix dans l'avenir, ce qui permet de
