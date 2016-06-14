@@ -62,7 +62,7 @@ promotion à 2,99 entre le 14 avril et le 27 avril:
     </Price>
     
 
-La balise <Price> peut contenir d'aucune à deux balises <PriceDate>, la balise
+La balise `<Price>` peut contenir d'aucune à deux balises <PriceDate>, la balise
 <PriceDate> contient elle même une balise <PriceDateRole> qui indique s'il
 s'agit d'une date de début (14) ou une date de fin (15) :
 
