@@ -94,13 +94,13 @@ changements de prix afin de les traiter localement à la date indiquée. Cela
 ##  Multi-formats
 
 Afin de modéliser le multi-formats (plusieurs fichiers pour une offre
-commerciale), ONIX 3.0 permet l'utilisation de la balise ProductPart. Cette
+commerciale), ONIX 3.0 permet l'utilisation de la balise `<ProductPart>`. Cette
 dernière étant plus limitée sémantiquement que la balise Product (pas de
 description de la protection par exemple), il faut coupler ProductPart avec
 des notice complète Product, indiqué comme "non vendu
-séparément"(<ProductAvailability>45</ProductAvailability>). Cela implique donc
+séparément"(`<ProductAvailability>45</ProductAvailability>`). Cela implique donc
 de croiser les notices Product avec leurs références dans les balises
-ProductPart.
+`<ProductPart>`.
 
 Par exemple, il est proposé une offre commerciale multi-formats comprenant un
 ePub avec watermark et un PDF avec watermark.
@@ -276,8 +276,8 @@ précédentes :
 Plusieurs manières de traiter ces données sont possibles :
 
   * faire une lecture croisée de l'ONIX en référençant dans un premier temps les notices "non vendues séparément" à partir de leur EAN (3xxx), puis récupérer les informations de ces notices dans un second temps via les balises ProductPart de l'offre commerciale. Il faut noter que les notices "non vendues séparément" arrivent toujours _avant_ dans le flux ONIX, ce qui permet éventuellement un traitement séquentiel. 
-  * ignorer les notices "non vendues séparément" et s'en remettre aux balises description des balises ProductPart (exemple: <ProductFormDescription>ePub avec Tatouage</ProductFormDescription>) 
-  * ignorer les notices "non vendues séparément" ainsi que les balises ProductPart et s'en remettre à la balise description le l'offre commerciale (exemple: <ProductFormDescription>Multi-format incluant PDF avec Tatouage, ePub avec Tatouage</ProductFormDescription>) 
+  * ignorer les notices "non vendues séparément" et s'en remettre aux balises description des balises ProductPart (exemple: `<ProductFormDescription>ePub avec Tatouage</ProductFormDescription>`) 
+  * ignorer les notices "non vendues séparément" ainsi que les balises ProductPart et s'en remettre à la balise description le l'offre commerciale (exemple: `<ProductFormDescription>Multi-format incluant PDF avec Tatouage, ePub avec Tatouage</ProductFormDescription>`) 
 
 ##  Mise à jour des couvertures
 
@@ -298,7 +298,7 @@ Plusieurs manières de traiter ces données sont possibles :
       </SupportingResource>
     
 
-La balise <ContentDate> avec le <ContentDateRole>17 (dernière mise à jour)
+La balise `<ContentDate>` avec le `<ContentDateRole>17` (dernière mise à jour)
 permet de déterminer quand la couverture à été mise à jour et ainsi de ne la
 télécharger que si nécessaire. Si la date est supérieure à la date de la
 couverture dans votre système, vous devez la récupérer et la remplacer. Dans
@@ -325,11 +325,11 @@ Il faut noter que les extraits utilisent également le même schema.
     
 
 Les titres à paraître sont indiqués via ONIX avec le statut de disponibilité
-<ProductAvailability>10 (pas encore disponible), la date de mise en vente
-prévue est renseignée via <MarketDate>. Dans l'exemple ci-dessus, le titre
+`<ProductAvailability>10` (pas encore disponible), la date de mise en vente
+prévue est renseignée via `<MarketDate>`. Dans l'exemple ci-dessus, le titre
 sera effectivement en vente le 15 avril 2013.
 
 Sans mise à jour entre temps, il est considéré que le produit doit être mis en
 vente à cette date. Malgré tout, un message de mise à jour rendant le livre
-disponible via <ProductAvailability>20 est envoyé le jour de la mise en vente.
+disponible via `<ProductAvailability>20` est envoyé le jour de la mise en vente.
 
