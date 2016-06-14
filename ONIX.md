@@ -62,14 +62,14 @@ promotion à 2,99 entre le 14 avril et le 27 avril:
     </Price>
     
 
-La balise `<Price>` peut contenir d'aucune à deux balises <PriceDate>, la balise
-<PriceDate> contient elle même une balise <PriceDateRole> qui indique s'il
+La balise `<Price>` peut contenir d'aucune à deux balises `<PriceDate>`, la balise
+<PriceDate> contient elle même une balise `<PriceDateRole>` qui indique s'il
 s'agit d'une date de début (14) ou une date de fin (15) :
 
-  * lorsque qu'il n'y a pas de balise <PriceDate>, cela signifie qu'il n'y a aucun changement de prix annoncé 
-  * lorsque qu'il n'y a qu'une balise <PriceDate> avec <PriceDateRole>14</PriceDateRole>, cela signifie qu'il s'agit d'un changement de prix permanent à la <Date> indiquée 
-  * lorsque qu'il n'y a qu'une balise <PriceDate> avec <PriceDateRole>15</PriceDateRole>, cela signifie la fin du prix initial à la <Date> indiquée 
-  * enfin, lorsque qu'il y a deux balises <PriceDate> avec les deux <PriceDateRole>, il s'agit d'une promotion entre les deux dates. 
+  * lorsque qu'il n'y a pas de balise `<PriceDate>`, cela signifie qu'il n'y a aucun changement de prix annoncé 
+  * lorsque qu'il n'y a qu'une balise `<PriceDate>` avec `<PriceDateRole>14</PriceDateRole>`, cela signifie qu'il s'agit d'un changement de prix permanent à la `<Date>` indiquée 
+  * lorsque qu'il n'y a qu'une balise `<PriceDate>` avec `<PriceDateRole>15</PriceDateRole>`, cela signifie la fin du prix initial à la `<Date>` indiquée 
+  * enfin, lorsque qu'il y a deux balises `<PriceDate>` avec les deux `<PriceDateRole>`, il s'agit d'une promotion entre les deux dates. 
 
 Le prix courant peux ainsi être isolé en fonction de la date
 courante :
