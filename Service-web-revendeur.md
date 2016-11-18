@@ -30,11 +30,9 @@ Le processus de commande se compose en trois étapes :
 
 ##  Récupération des métadonnées
 
-###  Trouver un ou plusieurs titres (Vocabulaire XML :
-immatériel.fr)
+###  Trouver un ou plusieurs titres (Vocabulaire XML : immatériel.fr)
 
-[https://ws.immateriel.fr/fr/web_service/book_query](https://ws.immateriel.fr/
-fr/web_service/book_query)
+[https://ws.immateriel.fr/fr/web_service/book_query](https://ws.immateriel.fr/fr/web_service/book_query)
 
 ####  Arguments
 
@@ -125,8 +123,7 @@ _Codes communs uniquement_
 [https://ws.immateriel.fr/fr/web_service/book_query_onix](https://ws.immaterie
 l.fr/fr/web_service/book_query_onix)
 
-_Mêmes arguments que pour le XML immatériel.fr, mais résultats sous la forme
-ONIX 2.1_
+_Mêmes arguments que pour le XML immatériel.fr, mais résultats sous la forme ONIX 2.1_
 
 ###  Trouver un ou plusieurs titres (vocabulaire ONIX 3.0)
 
@@ -190,8 +187,7 @@ fr/fr/web_service/push_customer)
 
 ###  Créer une nouvelle commande
 
-[https://ws.immateriel.fr/fr/web_service/push_order](https://ws.immateriel.fr/
-fr/web_service/push_order)
+[https://ws.immateriel.fr/fr/web_service/push_order](https://ws.immateriel.fr/fr/web_service/push_order)
 
 Si vous agissez au nom de plusieurs libraires, il est nécessaire de commencer
 par s'assurer que le libraire responsable de la commande existe dans notre
@@ -241,8 +237,7 @@ titres sont commandés.
 
 ###  Vérifier la capacité de retour
 
-[https://ws.immateriel.fr/fr/web_service/voidable_order](https://ws.immateriel
-.fr/fr/web_service/voidable_order)
+[https://ws.immateriel.fr/fr/web_service/voidable_order](https://ws.immateriel.fr/fr/web_service/voidable_order)
 
 Il est possible pour le revendeur d'effectuer des retours dans certaines
 conditions, par défaut un titre qui n'a pas été téléchargé, ou dont le DRM n'a
@@ -287,9 +282,7 @@ Sinon
 
 ###  Effectuer un retour
 
-[https://ws.immateriel.fr/fr/web_service/cancel_order](https://ws.immateriel.f
-r/fr/web_service/cancel_order) Attention, un seul retour est possible par
-commande.
+[https://ws.immateriel.fr/fr/web_service/cancel_order](https://ws.immateriel.fr/fr/web_service/cancel_order) Attention, un seul retour est possible par commande.
 
 ####  Arguments
 
@@ -349,8 +342,7 @@ eriel.fr/fr/web_service/order_download_list)
 
 ###  Liste des téléchargements disponibles pour un client donné
 
-[https://ws.immateriel.fr/fr/web_service/customer_download_list](https://ws.im
-materiel.fr/fr/web_service/customer_download_list)
+[https://ws.immateriel.fr/fr/web_service/customer_download_list](https://ws.immateriel.fr/fr/web_service/customer_download_list)
 
 ####  Arguments
 
@@ -370,8 +362,7 @@ voir liste pour une commande
 
 ###  Ajouter un revendeur (accès limité distributeurs)
 
-[https://ws.immateriel.fr/fr/web_service/push_reseller](https://ws.immateriel.
-fr/fr/web_service/push_reseller)
+[https://ws.immateriel.fr/fr/web_service/push_reseller](https://ws.immateriel.fr/fr/web_service/push_reseller)
 
 ####  Arguments
 
