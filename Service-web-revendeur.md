@@ -32,6 +32,8 @@ Le processus de commande se compose en trois étapes :
 
 ###  Trouver un ou plusieurs titres (Vocabulaire XML : immatériel.fr)
 
+_Cette méthode de récupération est obsolète, utiliser ONIX à la place_
+
 [https://ws.immateriel.fr/fr/web_service/book_query](https://ws.immateriel.fr/fr/web_service/book_query)
 
 ####  Arguments
