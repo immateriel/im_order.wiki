@@ -2,7 +2,7 @@
 ##  Introduction
 
 Des services spécifiques ont été conçus pour les commandes aux collectivités. 
-Ces derniers reprennent en grande partie la forme des services pour le grand public.
+Ces derniers reprennent en grande partie la forme des [https://github.com/immateriel/im_order/wiki/Service-web-revendeur](services pour le grand public).
 
 ####  Codes d'erreur communs
 
@@ -49,9 +49,7 @@ Contrairement au services à destination du grand public, il n'y a pas de servic
 
 Si vous agissez au nom de plusieurs libraires, il est nécessaire de commencer
 par s'assurer que le libraire responsable de la commande existe dans notre
-base. Pour cela, rendez-vous à la section [concernant les agrégateurs de libra
-iries](http://nu.immateriel.fr/documentation/index.php/Service_Web_revendeur#A
-jouter_un_revendeur_.28acc.C3.A8s_limit.C3.A9_distributeurs.29).
+base. Pour cela, rendez-vous à la section [concernant les agrégateurs de librairies](https://github.com/immateriel/im_order/wiki/Service-web-revendeur).
 
 ####  Arguments
 
