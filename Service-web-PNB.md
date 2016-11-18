@@ -2,7 +2,7 @@
 ##  Introduction
 
 Des services spécifiques ont été conçus pour les commandes aux collectivités. 
-Ces derniers reprennent en grande partie la forme des [https://github.com/immateriel/im_order/wiki/Service-web-revendeur](services pour le grand public).
+Ces derniers reprennent en grande partie la forme des [services pour le grand public](https://github.com/immateriel/im_order/wiki/Service-web-revendeur).
 
 ####  Codes d'erreur communs
 
