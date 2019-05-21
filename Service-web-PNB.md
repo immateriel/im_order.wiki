@@ -70,7 +70,7 @@ base. Pour cela, rendez-vous à la section [concernant les agrégateurs de libra
 
 ##### Notes
 
-**order_lines** doit être sous la forme &order_lines[ISBN1][price]=PRIX1&order_lines[ISBN1][qty]=QUANTITE1&order_lines[ISBN2][price]=PRIX2&order_lines[ISBN2][qty]=QUANTITE2 Le prix doit être renseigné en centimes (4,99 euros doit être indiqué 499). Pour nos partenaires hors UE, il est également possible d'indiquer la devise via order_lines[ISBN1][currency]=CAD 
+En cas d'utilisation d'une requête GET, **order_lines** doit être sous la forme &order_lines[ISBN1][price]=PRIX1&order_lines[ISBN1][qty]=QUANTITE1&order_lines[ISBN2][price]=PRIX2&order_lines[ISBN2][qty]=QUANTITE2 Le prix doit être renseigné en centimes (4,99 euros doit être indiqué 499). Pour nos partenaires hors UE, il est également possible d'indiquer la devise via order_lines[ISBN1][currency]=CAD 
 
 Renseigner une liste de titres pour une même commande permet d'économiser sur
 les E/S réseaux et ainsi d'accélérer le passage de commande lorsque plusieurs
@@ -109,10 +109,21 @@ titres sont commandés.
   * **loan_uid** : ID collectivité du prêt
   * **medium** : download ou streaming (streaming ignoré pour le moment)
 
+##### Obligatoire LCP
+
+  * **reader_uid** : identifiant de l'usager
+  * **reader_pass** : mot de passe de l'usager (chiffré SHA256 et encodé base64)
+  * **reader_hint** : courte indication d'oublie de mot de passe 
+
 #####  Facultatif
 
   * **callback_url** : URL d’indication de retour anticipé
-  
+  * **protection** : type de protection LCP ou ADOBE (ADOBE par défaut quand non renseigné)
+
+#####  Facultatif LCP
+
+  * **help_link** : lien vers indication pour oublie de mot de passe
+  * **extend_url** : URL d'indication de l'extension de durée de prêt
 
 ####  Réponse
 
@@ -120,7 +131,8 @@ titres sont commandés.
     <response>
      <result type="DownloadList" order_uid="UID">
       <product isbn="ISBN">
-       <link url="http://ws.immateriel.fr/fr/web_service/download/DLKEY/ID" name="Epub" format_key="epub" mimetype="application/epub"/>
+       <link url="http://ws.immateriel.fr/fr/web_service/download/DLKEY/ID/drm-adobe-pnb" name="Epub" format_key="epub" protection="drm-adobe-pnb" mimetype="application/epub"/>
+       <link url="http://ws.immateriel.fr/fr/web_service/download/DLKEY/ID/drm-lcp-pnb" name="Epub" format_key="epub" protection="drm-lcp-pnb" mimetype="application/epub"/>
       </product>
      </result>
     </response>
@@ -130,12 +142,45 @@ titres sont commandés.
   * **name** : nom de la ressource 
   * **mimetype** : type MIME de la ressource 
   * **format_key** : clé du format de la ressource 
+  * **protection** : type de protection drm-adobe-pnb ou drm-lcp-pnb
 
 ####  Codes d'erreur
 
   * UnknownOrderLine : la ligne de commande n'existe pas dans la base 
   * LoanAlreadyExists : une demande de prêt similaire a déjà été faite
   * LoanLimitReached : la limite des prêts est atteinte
+
+###  Etendre un prêt (LCP)
+
+[https://ws.immateriel.fr/fr/web_service/extend_loan_pnb](https://ws.immateriel.fr/fr/web_service/extend_loan_pnb)
+
+####  Arguments
+
+#####  Obligatoire
+
+  * **api_key** : Clé d'identification 
+  * **reseller_id** : ID revendeur immatériel.fr ou **reseller_dilicom_gencod** : ID revendeur dilicom 
+  * **order_line_uid** : ID ligne commande revendeur 
+  * **loan_uid** : ID collectivité du prêt
+
+####  Réponse
+
+    
+    <response>
+     <result type="ExtendLoan" loan_uid="UID">
+      <status>
+      <!-- donnée LSD au format JSON -->
+      </status>
+     </result>
+    </response>
+    
+
+  * **status** : donnée LSD au format JSON
+
+####  Codes d'erreur
+
+  * UnknownOrderLine : la ligne de commande n'existe pas dans la base 
+  * UnknownLcpLicense : la license n'existe pas
 
 
 ###  Récupérer les détails de lignes de commandes
