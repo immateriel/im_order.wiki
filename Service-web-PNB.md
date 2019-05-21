@@ -132,7 +132,6 @@ titres sont commandés.
      <result type="DownloadList" order_uid="UID">
       <product isbn="ISBN">
        <link url="http://ws.immateriel.fr/fr/web_service/download/DLKEY/ID/drm-adobe-pnb" name="Epub" format_key="epub" protection="drm-adobe-pnb" mimetype="application/epub"/>
-       <link url="http://ws.immateriel.fr/fr/web_service/download/DLKEY/ID/drm-lcp-pnb" name="Epub" format_key="epub" protection="drm-lcp-pnb" mimetype="application/epub"/>
       </product>
      </result>
     </response>
