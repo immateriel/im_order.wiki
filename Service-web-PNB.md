@@ -161,6 +161,7 @@ titres sont commandés.
   * **reseller_id** : ID revendeur immatériel.fr ou **reseller_dilicom_gencod** : ID revendeur dilicom 
   * **order_line_uid** : ID ligne commande revendeur 
   * **loan_uid** : ID collectivité du prêt
+  * **end** : nouvelle date de fin du prêt (iso8601)
 
 ####  Réponse
 
@@ -179,7 +180,41 @@ titres sont commandés.
 ####  Codes d'erreur
 
   * UnknownOrderLine : la ligne de commande n'existe pas dans la base 
-  * UnknownLcpLicense : la license n'existe pas
+  * UnknownLoan : le prêt n'existe pas dans la base
+  * UnknownLcpLicense : la license n'existe pas ou l'extension n'est pas possible
+
+###  Retour anticipé d'un prêt (LCP)
+
+[https://ws.immateriel.fr/fr/web_service/return_loan_pnb](https://ws.immateriel.fr/fr/web_service/return_loan_pnb)
+
+####  Arguments
+
+#####  Obligatoire
+
+  * **api_key** : Clé d'identification 
+  * **reseller_id** : ID revendeur immatériel.fr ou **reseller_dilicom_gencod** : ID revendeur dilicom 
+  * **order_line_uid** : ID ligne commande revendeur 
+  * **loan_uid** : ID collectivité du prêt
+
+####  Réponse
+
+    
+    <response>
+     <result type="ReturnLoan" loan_uid="UID">
+      <status>
+      <!-- donnée LSD au format JSON -->
+      </status>
+     </result>
+    </response>
+    
+
+  * **status** : donnée LSD au format JSON
+
+####  Codes d'erreur
+
+  * UnknownOrderLine : la ligne de commande n'existe pas dans la base
+  * UnknownLoan : le prêt n'existe pas dans la base
+  * UnknownLcpLicense : la license n'existe pas ou le retour n'est pas possible
 
 
 ###  Récupérer les détails de lignes de commandes
