@@ -137,6 +137,8 @@ titres sont commandés.
     </response>
     
 
+Note: un lien supplémentaire sera proposé pour LCP uniquement si les arguments obligatoires LCP sont renseignés.
+
   * **url** : lien vers la ressource 
   * **name** : nom de la ressource 
   * **mimetype** : type MIME de la ressource 
