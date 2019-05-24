@@ -183,7 +183,8 @@ Note: un lien supplémentaire sera proposé pour LCP uniquement si les arguments
 
   * UnknownOrderLine : la ligne de commande n'existe pas dans la base 
   * UnknownLoan : le prêt n'existe pas dans la base
-  * UnknownLcpLicense : la license n'existe pas ou l'extension n'est pas possible
+  * UnknownLcpLicense : la license n'existe pas
+  * CannotExtendLcpLicense : l'extension demandée n'est pas possible
 
 ###  Retour anticipé d'un prêt (LCP)
 
@@ -216,8 +217,8 @@ Note: un lien supplémentaire sera proposé pour LCP uniquement si les arguments
 
   * UnknownOrderLine : la ligne de commande n'existe pas dans la base
   * UnknownLoan : le prêt n'existe pas dans la base
-  * UnknownLcpLicense : la license n'existe pas ou le retour n'est pas possible
-
+  * UnknownLcpLicense : la license n'existe pas
+  * CannotReturnLcpLicense : le retour demandé n'est pas possible
 
 ###  Récupérer les détails de lignes de commandes
 
