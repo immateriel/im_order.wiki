@@ -53,19 +53,7 @@ _Cette méthode de récupération est obsolète, utiliser ONIX à la place_
 _Si aucun argument de recherche n'est spécifié, tous les titres disponibles à
 la vente pour le revendeur sont retournés_
 
-####  Réponse
-
-La réponse renvoyée est un flux xml validable à l'aide d'un [schéma Relax NG](
-http://nu.immateriel.fr/documentation/index.php/Service_Web_revendeur/Sch%C3%A
-9ma_pour_les_m%C3%A9tadonn%C3%A9es_%C3%A0_destination_des_revendeurs_%28format
-_Relax_NG%29) (voir aussi la version _human-friendly_ [en syntaxe compacte](ht
-tp://nu.immateriel.fr/documentation/index.php/Service_Web_revendeur/Sch%C3%A9m
-a_pour_les_m%C3%A9tadonn%C3%A9es_%C3%A0_destination_des_revendeurs_%28format_R
-elax_NG%2C_version_compacte%29) et [la version du W3C](http://nu.immateriel.fr
-/documentation/index.php/Service_Web_revendeur/Sch%C3%A9ma_pour_les_m%C3%A9tad
-onn%C3%A9es_%C3%A0_destination_des_revendeurs_%28format_W3C%29)).
-
-    
+####  Réponse    
     <response>
      <result type="Books">
       <book isbn="ISBN">
@@ -109,10 +97,7 @@ onn%C3%A9es_%C3%A0_destination_des_revendeurs_%28format_W3C%29)).
 
 #####  A propos de la réponse
 
-Une œuvre (_book_) est associée à 1 ou plusieurs offres (_product_), une offre
-est composée de 1 ou plusieurs ressources (_resource_). Toutes les offres
-associées à une œuvre partagent les mêmes métadonnées ; les
-seules différences sont le prix, les ressources et l'isbn.
+Une œuvre (_book_) est associée à 1 ou plusieurs offres (_product_), une offre est composée de 1 ou plusieurs ressources (_resource_). Toutes les offres associées à une œuvre partagent les mêmes métadonnées ; les seules différences sont le prix, les ressources et l'isbn.
 
 **Notez que c'est l'ISBN de l'offre (_product_) qu'il faut utiliser pour passer commande.**
 
@@ -122,33 +107,27 @@ _Codes communs uniquement_
 
 ###  (OBSOLÈTE) Trouver un ou plusieurs titres (vocabulaire ONIX)
 
-[https://ws.immateriel.fr/fr/web_service/book_query_onix](https://ws.immaterie
-l.fr/fr/web_service/book_query_onix)
+[https://ws.immateriel.fr/fr/web_service/book_query_onix](https://ws.immateriel.fr/fr/web_service/book_query_onix)
 
 _Mêmes arguments que pour le XML immatériel.fr, mais résultats sous la forme ONIX 2.1_
 
 ###  Trouver un ou plusieurs titres (vocabulaire ONIX 3.0)
 
-[https://ws.immateriel.fr/fr/web_service/book_query_onix_3_dilicom](https://ws
-.immateriel.fr/fr/web_service/book_query_onix_3_dilicom)
+[https://ws.immateriel.fr/fr/web_service/book_query_onix_3_dilicom](https://ws.immateriel.fr/fr/web_service/book_query_onix_3_dilicom)
 
-_Mêmes arguments que pour le XML immatériel.fr, mais résultats sous la forme
-ONIX 3.0_
+_Mêmes arguments que pour le XML immatériel.fr, mais résultats sous la forme ONIX 3.0_
 
 ###  Trouver un ou plusieurs titres (format Unimarc)
 
-[https://ws.immateriel.fr/fr/web_service/book_query_unimarc](https://ws.immate
-riel.fr/fr/web_service/book_query_unimarc)
+[https://ws.immateriel.fr/fr/web_service/book_query_unimarc](https://ws.immateriel.fr/fr/web_service/book_query_unimarc)
 
-(Incomplet) _Mêmes arguments que pour le XML immatériel.fr, mais résultats
-sous la forme Unimarc_
+(Incomplet) _Mêmes arguments que pour le XML immatériel.fr, mais résultats sous la forme Unimarc_
 
 ##  Processus de commande
 
 ###  Créer un ID pour un client
 
-[https://ws.immateriel.fr/fr/web_service/push_customer](https://ws.immateriel.
-fr/fr/web_service/push_customer)
+[https://ws.immateriel.fr/fr/web_service/push_customer](https://ws.immateriel.fr/fr/web_service/push_customer)
 
 ####  Arguments
 
@@ -191,10 +170,7 @@ fr/fr/web_service/push_customer)
 
 [https://ws.immateriel.fr/fr/web_service/push_order](https://ws.immateriel.fr/fr/web_service/push_order)
 
-Si vous agissez au nom de plusieurs libraires, il est nécessaire de commencer
-par s'assurer que le libraire responsable de la commande existe dans notre
-base. Pour cela, rendez-vous à la section [concernant les agrégateurs de libra
-iries](http://nu.immateriel.fr/documentation/index.php/Service_Web_revendeur#A
+Si vous agissez au nom de plusieurs libraires, il est nécessaire de commencer par s'assurer que le libraire responsable de la commande existe dans notre base. Pour cela, rendez-vous à la section [concernant les agrégateurs de librairies](http://nu.immateriel.fr/documentation/index.php/Service_Web_revendeur#A
 jouter_un_revendeur_.28acc.C3.A8s_limit.C3.A9_distributeurs.29).
 
 ####  Arguments
@@ -211,15 +187,13 @@ jouter_un_revendeur_.28acc.C3.A8s_limit.C3.A9_distributeurs.29).
     * **currency** (facultatif, EUR par défaut) : devise 
     * **qty** : quantité commandée 
 
-**order_lines** doit être sous la forme &order_lines[ISBN1][price]=PRIX1&order_lines[ISBN1][qty]=QUANTITE1&order_lines[ISBN2][price]=PRIX2&order_lines[ISBN2][qty]=QUANTITE2 Le prix doit être renseigné en centimes (4,99 euros doit être indiqué 499). Pour nos partenaires hors UE, il est également possible d'indiquer la devise via order_lines[ISBN1][currency]=CAD 
+**order_lines** doit être sous la forme &order_lines[ISBN1][price]=PRIX1&order_lines[ISBN1][qty]=QUANTITE1order_lines[ISBN2][price]=PRIX2&order_lines[ISBN2][qty]=QUANTITE2 Le prix doit être renseigné en centimes (4,99 euros doit être indiqué 499). Pour nos partenaires hors UE, il est également possible d'indiquer la devise via order_lines[ISBN1][currency]=CAD 
 
-Renseigner une liste de titres pour une même commande permet d'économiser sur
-les E/S réseaux et ainsi d'accélérer le passage de commande lorsque plusieurs
-titres sont commandés.
+Renseigner une liste de titres pour une même commande permet d'économiser sur les E/S réseaux et ainsi d'accélérer le passage de commande lorsque plusieurs titres sont commandés.
 
 ####  Réponse
 
-    
+   
     <response>
       <result type="OrderCreated" download_key="CLETELECHARGEMENT" tax="xxx" amount="yyy" id="ID_immateriel" order_uid="UID_revendeur">OK</result>
     </response>
@@ -241,10 +215,7 @@ titres sont commandés.
 
 [https://ws.immateriel.fr/fr/web_service/voidable_order](https://ws.immateriel.fr/fr/web_service/voidable_order)
 
-Il est possible pour le revendeur d'effectuer des retours dans certaines
-conditions, par défaut un titre qui n'a pas été téléchargé, ou dont le DRM n'a
-pas été activé, peut être retourner. Afin d'effectuer un retour, il faut
-d'abord vérifier si le retour est possible.
+Il est possible pour le revendeur d'effectuer des retours dans certaines conditions, par défaut un titre qui n'a pas été téléchargé, ou dont le DRM n'a pas été activé, peut être retourner. Afin d'effectuer un retour, il faut d'abord vérifier si le retour est possible.
 
 ####  Arguments
 
@@ -261,8 +232,7 @@ d'abord vérifier si le retour est possible.
 
 ####  Réponse
 
-Si un des produits ne peut pas être annulés, une liste des
-téléchargements/activations DRM est renvoyé
+Si un des produits ne peut pas être annulés, une liste des téléchargements/activations DRM est renvoyé
 
     
     <response>
@@ -309,8 +279,7 @@ Sinon
 
 ###  Liste des téléchargements disponible pour une commande
 
-[https://ws.immateriel.fr/fr/web_service/order_download_list](https://ws.immat
-eriel.fr/fr/web_service/order_download_list)
+[https://ws.immateriel.fr/fr/web_service/order_download_list](https://ws.immateriel.fr/fr/web_service/order_download_list)
 
 ####  Arguments
 
