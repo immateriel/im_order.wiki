@@ -180,13 +180,14 @@ Si vous agissez au nom de plusieurs libraires, il est nécessaire de commencer p
   * **reseller_id** : ID revendeur immatériel.fr ou **reseller_dilicom_gencod** : ID revendeur dilicom 
   * **order_uid** : ID commande revendeur 
   * **customer_uid** : ID client revendeur 
-  * **(OBSOLÈTE, ne plus utiliser) books** : liste ISBN des produits sous la forme &books[]=ISBN1&books[]=ISBN2&books[]=ISBN3 
+  * **(OBSOLÈTE, utiliser order_lines à la place) books** : liste ISBN des produits sous la forme &books[]=ISBN1&books[]=ISBN2&books[]=ISBN3 
   * **order_lines** : table de hachage des lignes de commandes ayant pour chaque produit : 
     * **price** : prix en centimes 
     * **currency** (facultatif, EUR par défaut) : devise 
     * **qty** : quantité commandée 
+    * **special_code** : code spécial (pré-commandes, 3 pour 2, etc)
 
-**order_lines** doit être sous la forme &order_lines[ISBN1][price]=PRIX1&order_lines[ISBN1][qty]=QUANTITE1order_lines[ISBN2][price]=PRIX2&order_lines[ISBN2][qty]=QUANTITE2 Le prix doit être renseigné en centimes (4,99 euros doit être indiqué 499). Pour nos partenaires hors UE, il est également possible d'indiquer la devise via order_lines[ISBN1][currency]=CAD 
+Pour une requête GET, **order_lines** doit être sous la forme &order_lines[ISBN1][price]=PRIX1&order_lines[ISBN1][qty]=QUANTITE1order_lines[ISBN2][price]=PRIX2&order_lines[ISBN2][qty]=QUANTITE2 Le prix doit être renseigné en centimes (4,99 euros doit être indiqué 499). Pour nos partenaires hors UE, il est également possible d'indiquer la devise via order_lines[ISBN1][currency]=CAD 
 
 Renseigner une liste de titres pour une même commande permet d'économiser sur les E/S réseaux et ainsi d'accélérer le passage de commande lorsque plusieurs titres sont commandés.
 
