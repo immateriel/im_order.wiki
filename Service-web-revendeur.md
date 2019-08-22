@@ -170,8 +170,7 @@ _Mêmes arguments que pour le XML immatériel.fr, mais résultats sous la forme 
 
 [https://ws.immateriel.fr/fr/web_service/push_order](https://ws.immateriel.fr/fr/web_service/push_order)
 
-Si vous agissez au nom de plusieurs libraires, il est nécessaire de commencer par s'assurer que le libraire responsable de la commande existe dans notre base. Pour cela, rendez-vous à la section [concernant les agrégateurs de librairies](http://nu.immateriel.fr/documentation/index.php/Service_Web_revendeur#A
-jouter_un_revendeur_.28acc.C3.A8s_limit.C3.A9_distributeurs.29).
+Si vous agissez au nom de plusieurs libraires, il est nécessaire de commencer par s'assurer que le libraire responsable de la commande existe dans notre base (voir push_reseller).
 
 ####  Arguments
 
