@@ -118,6 +118,7 @@ titres sont commandés.
 #####  Facultatif
 
   * **callback_url** : URL d’indication de retour anticipé
+  * **duration** : durée du prêt, en secondes (2 mois par défaut, soit 5184000 secondes)
 
 #####  Facultatif LCP
 
@@ -184,6 +185,7 @@ Note: un lien supplémentaire sera proposé pour LCP uniquement si les arguments
   * UnknownOrderLine : la ligne de commande n'existe pas dans la base 
   * UnknownLoan : le prêt n'existe pas dans la base
   * UnknownLcpLicense : la license n'existe pas
+  * LoanNotFulfilled : le prêt n'a pas été activé par l'usager
   * CannotExtendLcpLicense : l'extension demandée n'est pas possible
 
 ###  Retour anticipé d'un prêt (LCP)
@@ -218,6 +220,7 @@ Note: un lien supplémentaire sera proposé pour LCP uniquement si les arguments
   * UnknownOrderLine : la ligne de commande n'existe pas dans la base
   * UnknownLoan : le prêt n'existe pas dans la base
   * UnknownLcpLicense : la license n'existe pas
+  * LoanNotFulfilled : le prêt n'a pas été activé par l'usager
   * CannotReturnLcpLicense : le retour demandé n'est pas possible
 
 ###  Récupérer les détails de lignes de commandes
