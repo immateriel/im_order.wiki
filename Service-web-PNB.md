@@ -47,9 +47,8 @@ _Codes communs uniquement_
 
 Contrairement au services à destination du grand public, il n'y a pas de service de création de client final.
 
-Si vous agissez au nom de plusieurs libraires, il est nécessaire de commencer
-par s'assurer que le libraire responsable de la commande existe dans notre
-base. Pour cela, rendez-vous à la section [concernant les agrégateurs de librairies](https://github.com/immateriel/im_order/wiki/Service-web-revendeur).
+Si vous agissez au nom de plusieurs libraires, il est nécessaire de commencer par s'assurer que le libraire responsable de la commande existe dans notre base.  
+Pour cela, rendez-vous à la section [concernant les agrégateurs de librairies](https://github.com/immateriel/im_order/wiki/Service-web-revendeur).
 
 ####  Arguments
 
@@ -70,19 +69,20 @@ base. Pour cela, rendez-vous à la section [concernant les agrégateurs de libra
 
 ##### Notes
 
-En cas d'utilisation d'une requête GET, **order_lines** doit être sous la forme &order_lines[ISBN1][price]=PRIX1&order_lines[ISBN1][qty]=QUANTITE1&order_lines[ISBN2][price]=PRIX2&order_lines[ISBN2][qty]=QUANTITE2 Le prix doit être renseigné en centimes (4,99 euros doit être indiqué 499). Pour nos partenaires hors UE, il est également possible d'indiquer la devise via order_lines[ISBN1][currency]=CAD 
+En cas d’utilisation d'une requête `GET`, **order_lines** doit être sous la forme  
+`&order_lines[ISBN1][price]=PRIX1&order_lines[ISBN1][qty]=QUANTITE1&order_lines[ISBN2][price]=PRIX2&order_lines[ISBN2][qty]=QUANTITE2`  
+Le prix doit être renseigné en centimes (4,99 euros doit être indiqué 499).  
+Pour nos partenaires hors UE, il est également possible d’indiquer la devise via `order_lines[ISBN1][currency]=CAD`.
 
-Renseigner une liste de titres pour une même commande permet d'économiser sur
-les E/S réseaux et ainsi d'accélérer le passage de commande lorsque plusieurs
-titres sont commandés.
+Renseigner une liste de titres pour une même commande permet d'économiser sur les E/S réseaux et ainsi d'accélérer le passage de commande lorsque plusieurs titres sont commandés.
 
 ####  Réponse
 
-    
-    <response>
-      <result type="OrderCreated" download_key="CLETELECHARGEMENT" tax="xxx" amount="yyy" id="ID_immateriel" order_uid="UID_revendeur">OK</result>
-    </response>
-    
+```xml
+<response>
+  <result type="OrderCreated" download_key="CLETELECHARGEMENT" tax="xxx" amount="yyy" id="ID_immateriel" order_uid="UID_revendeur">OK</result>
+</response>
+```
 
   * **id** : ID de la commande dans la base immatériel.fr 
   * **order_uid** : ID de la commande dans la base du revendeur 
@@ -127,16 +127,16 @@ titres sont commandés.
 
 ####  Réponse
 
-    
-    <response>
-     <result type="DownloadList" order_uid="UID">
-      <product isbn="ISBN">
-       <link url="http://ws.immateriel.fr/fr/web_service/download/DLKEY/ID/drm-adobe-pnb" name="Epub" format_key="epub" protection="drm-adobe-pnb" mimetype="application/epub"/>
-       <link url="http://ws.immateriel.fr/fr/web_service/download/DLKEY/ID/drm-lcp-pnb" name="Epub" format_key="epub" protection="drm-lcp-pnb" mimetype="application/epub"/>
-      </product>
-     </result>
-    </response>
-    
+```xml
+<response>
+  <result type="DownloadList" order_uid="UID">
+    <product isbn="ISBN">
+      <link url="http://ws.immateriel.fr/fr/web_service/download/DLKEY/ID/drm-adobe-pnb" name="Epub" format_key="epub" protection="drm-adobe-pnb" mimetype="application/epub"/>
+      <link url="http://ws.immateriel.fr/fr/web_service/download/DLKEY/ID/drm-lcp-pnb" name="Epub" format_key="epub" protection="drm-lcp-pnb" mimetype="application/epub"/>
+    </product>
+  </result>
+</response>
+```
 
 Note: un lien supplémentaire sera proposé pour LCP uniquement si les arguments obligatoires LCP sont renseignés.
 
@@ -168,15 +168,15 @@ Note: un lien supplémentaire sera proposé pour LCP uniquement si les arguments
 
 ####  Réponse
 
-    
-    <response>
-     <result type="ExtendLoan" loan_uid="UID">
-      <status>
+```xml
+<response>
+  <result type="ExtendLoan" loan_uid="UID">
+    <status>
       <!-- donnée LSD au format JSON -->
-      </status>
-     </result>
-    </response>
-    
+    </status>
+  </result>
+</response>
+```
 
   * **status** : donnée LSD au format JSON
 
@@ -203,15 +203,15 @@ Note: un lien supplémentaire sera proposé pour LCP uniquement si les arguments
 
 ####  Réponse
 
-    
-    <response>
-     <result type="ReturnLoan" loan_uid="UID">
-      <status>
+```xml
+<response>
+  <result type="ReturnLoan" loan_uid="UID">
+    <status>
       <!-- donnée LSD au format JSON -->
-      </status>
-     </result>
-    </response>
-    
+    </status>
+  </result>
+</response>
+```
 
   * **status** : donnée LSD au format JSON
 
@@ -237,13 +237,13 @@ Note: un lien supplémentaire sera proposé pour LCP uniquement si les arguments
 
 ####  Réponse
 
-
-    <response>
-     <result type="OrderPnb">
-      <order_line order_line_uid="uid" total_loans="EMPRUNT MAX POUR CETTE LIGNE" current_loans="NB EMPRUNTS EFFECTUÉS" remaining_loans="NB EMPRUNTS RESTANTS"/>
-     </result>
-    </response>
-    
+```xml
+<response>
+  <result type="OrderPnb">
+    <order_line order_line_uid="uid" total_loans="EMPRUNT MAX POUR CETTE LIGNE" current_loans="NB EMPRUNTS EFFECTUÉS" remaining_loans="NB EMPRUNTS RESTANTS"/>
+  </result>
+</response>
+```
 
 ####  Codes d'erreur
 
